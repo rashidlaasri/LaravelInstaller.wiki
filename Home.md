@@ -1,7 +1,1 @@
-**_`### Welcome to the LaravelInstaller wiki!`_**
-
-***
-
-***
-
-***
+Welcome to the LaravelInstaller wiki!
